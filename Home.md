@@ -9,6 +9,8 @@ The project is for URL Shortener, Custom Links & Link Management. Below are the 
 # Screenshots
 ![](https://github.com/jeevanreddyg/ShortUrlProject/blob/master/Screenshots/Home.png)
 
+![](https://github.com/jeevanreddyg/ShortUrlProject/blob/master/Screenshots/Links.png)
+
 
 # Techincal specifications 
 
