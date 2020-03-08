@@ -33,7 +33,8 @@ Things Todo:
 * Install .net core SDK 3.1
 * Visual studio 2019 
 * Create the SQL Database **AppShortUrlContext**
-* In Visual Studio, you can use the Package Manager Console to apply pending migrations to the database:
+
+In Visual Studio, you can use the Package Manager Console to apply pending migrations to the database:
 
 PM> Update-Database
 
