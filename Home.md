@@ -6,6 +6,9 @@ The project is for URL Shortener, Custom Links & Link Management. Below are the 
 * View short links created (Logged in User Only)
 * View analytics (Need to be implemented) 
 
+# Design
+![](https://github.com/jeevanreddyg/ShortUrlProject/blob/master/Screenshots/highleveldesign.png)
+
 # Screenshots
 ![](https://github.com/jeevanreddyg/ShortUrlProject/blob/master/Screenshots/Home.png)
 
