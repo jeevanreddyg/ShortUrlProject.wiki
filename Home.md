@@ -8,9 +8,12 @@ The project is for URL Shortener, Custom Links & Link Management. Below are the 
 
 # Techincal specifications 
 
-
 **Technical Stack**
 * .Net Core 3.1
 * Angular 8.2
 * SQL Server
 * C#
+
+Things Todo:
+* IApi* interfaces 
+* Test cases
