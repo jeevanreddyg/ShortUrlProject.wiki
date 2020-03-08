@@ -7,6 +7,7 @@ The project is for URL Shortener, Custom Links & Link Management. Below are the 
 * View analytics (Need to be implemented) 
 
 # Screenshots
+![](https://github.com/jeevanreddyg/ShortUrlProject/blob/master/Screenshots/Home.png)
 
 
 # Techincal specifications 
